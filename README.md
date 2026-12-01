@@ -33,6 +33,16 @@ FPV-пилот и любитель разбирать устройства, чт
 
 Всё, что тестирую, живёт здесь: отдельная сеть за файрволом, свои виртуалки и своё радиооборудование. Чужие сети и устройства не трогаю.
 
+#### Сотрудничество
+
+Открыт к совместной работе:
+
+- 🔎 **проверка защиты** домашней или офисной сети и Windows-машин, только с согласия владельца;
+- 🧩 **open-source**: приватность, шифрование, инструменты для проверки безопасности;
+- 🛸 **FPV и железо**: сборка, настройка, радиосвязь.
+
+Написать можно в Telegram-канал [Кира · Data Diver](https://t.me/datadiver_ru) или в [LinkedIn](https://www.linkedin.com/in/datadiverru).
+
 #### Инструменты
 
 ![Rust](https://img.shields.io/badge/Rust-1b1f24?style=flat-square&logo=rust&logoColor=white)
@@ -60,5 +70,7 @@ An FPV pilot who likes taking devices apart to see how they work and where they 
 - 🔐 **Privacy** - software that works without the cloud and without tracking.
 
 **Projects:** 🌈 [Opal](https://github.com/datadiver-ru/opal) - anonymous messenger, open source (Rust · Flutter) · 💎 [Adamant](https://github.com/datadiver-ru/adamant) - security check for Windows and your own network (Node.js · PowerShell) · 🔴 [Odem](https://datadiver-ru.github.io/en/odem.html) - accounting that cannot be read from outside (Node.js)
+
+**Open to collaboration:** security checks of home and office networks and Windows machines (with the owner's consent), open-source privacy and security tools, FPV and hardware. Reach out via [LinkedIn](https://www.linkedin.com/in/datadiverru) or the [Telegram channel](https://t.me/datadiver_ru).
 
 **Elsewhere:** [datadiver-ru.github.io](https://datadiver-ru.github.io/en/) · [github.com/datadiver-ru](https://github.com/datadiver-ru)
