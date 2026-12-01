@@ -30,8 +30,9 @@ FPV-пилот и любитель разбирать устройства, чт
 #### Открытые инструменты
 
 <p>
-  <a href="https://github.com/datadiver-ru/kira-toolbox"><img src="assets/card-toolbox.png" alt="Kira's toolbox: инструменты приватности, чистка фото, проверка пароля по утечкам, аудит автозапуска. Python, PowerShell, MIT" width="48%"></a>
-  <a href="https://t.me/teamcheck_drill_bot/drill"><img src="assets/card-teamcheck.png" alt="Team Check: тренировка по безопасности для команды, 15 ситуаций и слабое место команды. Telegram и браузер" width="48%"></a>
+  <a href="https://github.com/FpvPrince/flipper-apps"><img src="assets/card-flipper.png" alt="Flipper apps: игра Rune Keeper (дракон на рунах из своих карт), Card Insight (что знает твоя карта) и Jam Watch (детектор глушилки). C, NFC, Sub-GHz" width="32%"></a>
+  <a href="https://github.com/datadiver-ru/kira-toolbox"><img src="assets/card-toolbox.png" alt="Kira's toolbox: инструменты приватности, чистка фото, проверка пароля по утечкам, аудит автозапуска. Python, PowerShell, MIT" width="32%"></a>
+  <a href="https://t.me/teamcheck_drill_bot/drill"><img src="assets/card-teamcheck.png" alt="Team Check: тренировка по безопасности для команды, 15 ситуаций и слабое место команды. Telegram и браузер" width="32%"></a>
 </p>
 
 #### Лаборатория
@@ -80,7 +81,7 @@ An FPV pilot who likes taking devices apart to see how they work and where they 
 
 **Projects:** 🌈 [Opal](https://github.com/datadiver-ru/opal) - anonymous messenger, open source (Rust · Flutter) · 💎 [Adamant](https://github.com/datadiver-ru/adamant) - security check for Windows and your own network (Node.js · PowerShell) · 🔴 [Odem](https://datadiver-ru.github.io/en/odem.html) - accounting that cannot be read from outside (Node.js)
 
-**Open tools:** 🧰 [Kira's toolbox](https://github.com/datadiver-ru/kira-toolbox) - small privacy tools (MIT) · 👥 [Team Check](https://t.me/teamcheck_drill_bot/drill) - a security drill for teams, in Telegram or the browser
+**Open tools:** 🐬 [Flipper apps](https://github.com/FpvPrince/flipper-apps) - Rune Keeper (a dragon game on your own cards), Card Insight and Jam Watch for Flipper Zero, in C · 🧰 [Kira's toolbox](https://github.com/datadiver-ru/kira-toolbox) - small privacy tools (MIT) · 👥 [Team Check](https://t.me/teamcheck_drill_bot/drill) - a security drill for teams, in Telegram or the browser
 
 **Open to collaboration:** security checks of home and office networks and Windows machines (with the owner's consent), open-source privacy and security tools, FPV and hardware. I also build websites, automation and internal tools for companies; client names stay private. Reach out via [LinkedIn](https://www.linkedin.com/in/datadiverru) or the [Telegram channel](https://t.me/datadiver_ru).
 
