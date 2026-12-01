@@ -16,15 +16,22 @@ FPV-пилот и любитель разбирать устройства, чт
 | :---: | :--- |
 | 🛸 | **FPV.** Собираю и настраиваю квадрокоптеры, летаю. |
 | 📡 | **Железо и радио.** Flipper Zero, Wi-Fi и радиоэфир: смотрю, как устройства общаются между собой и как их от этого защитить. |
+| 🛡️ | **Пентест.** Проверяю защиту на своём домашнем стенде: виртуалки, Wi-Fi, радио. Только своё железо. |
 | 🔐 | **Приватность.** Пишу программы, которые работают без облака и без слежки. |
 
 #### Проекты
 
-| Проект | Что это | На чём |
-| :--- | :--- | :--- |
-| 🌈 [**Опал**](https://github.com/datadiver-ru/opal) | Анонимный мессенджер: без номера телефона, сквозное шифрование, Tor внутри. Открытый код | Rust · Flutter |
-| 💎 [**Адамант**](https://github.com/datadiver-ru/adamant) | Проверка защиты Windows и своей сети, ничего не отправляет наружу | Node.js · PowerShell |
-| 🔴 [**Одем**](https://datadiver-ru.github.io/odem.html) | Бухгалтерия, которую невозможно прочитать извне | Node.js |
+<p>
+  <a href="https://github.com/datadiver-ru/opal"><img src="assets/card-opal.png" alt="Опал: анонимный мессенджер без номера телефона, с Tor внутри. Rust, Flutter" width="32%"></a>
+  <a href="https://github.com/datadiver-ru/adamant"><img src="assets/card-adamant.png" alt="Адамант: проверка защиты Windows и своей сети, ничего не отправляет наружу. Node.js, PowerShell" width="32%"></a>
+  <a href="https://datadiver-ru.github.io/odem.html"><img src="assets/card-odem.png" alt="Одем: бухгалтерия, которую невозможно прочитать извне. Node.js, шифрование" width="32%"></a>
+</p>
+
+#### Лаборатория
+
+<img src="assets/lab.png" alt="Схема домашнего стенда: интернет, файрвол, изолированная домашняя сеть, лабораторный VLAN с виртуалками Kali, Windows 11 и Ubuntu, Адамант проверяет защиту; рядом радиозона: Flipper Zero, тестовая точка Wi-Fi, SDR и FPV-дрон" width="100%">
+
+Всё, что тестирую, живёт здесь: отдельная сеть за файрволом, свои виртуалки и своё радиооборудование. Чужие сети и устройства не трогаю.
 
 #### Инструменты
 
@@ -49,6 +56,7 @@ An FPV pilot who likes taking devices apart to see how they work and where they 
 
 - 🛸 **FPV** - I build and tune quadcopters, and fly them.
 - 📡 **Hardware and radio** - Flipper Zero, Wi-Fi and RF: how devices talk to each other, and how to protect them from it.
+- 🛡️ **Pentesting** - I test defences in my home lab (diagram above): VMs, Wi-Fi, radio. My own gear only.
 - 🔐 **Privacy** - software that works without the cloud and without tracking.
 
 **Projects:** 🌈 [Opal](https://github.com/datadiver-ru/opal) - anonymous messenger, open source (Rust · Flutter) · 💎 [Adamant](https://github.com/datadiver-ru/adamant) - security check for Windows and your own network (Node.js · PowerShell) · 🔴 [Odem](https://datadiver-ru.github.io/en/odem.html) - accounting that cannot be read from outside (Node.js)
