@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="ISHARADJA - FPV, железо и безопасность: квадрокоптер сверху в рамке экрана FPV-очков / ISHARADJA - FPV, hardware and security: a quadcopter seen from above inside an FPV goggles screen" width="100%">
+  <img src="assets/banner.png" alt="ISHARADJA - FPV, железо и безопасность: квадрокоптер сверху в рамке захвата на экране FPV-очков, с замком и радаром / ISHARADJA - FPV, hardware and security: a quadcopter seen from above, locked in a targeting frame on an FPV goggles screen, with a padlock and radar" width="100%">
 </p>
 
 <p align="center">
