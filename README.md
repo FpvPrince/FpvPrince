@@ -27,6 +27,13 @@ FPV-пилот и любитель разбирать устройства, чт
   <a href="https://datadiver-ru.github.io/odem.html"><img src="assets/card-odem.png" alt="Одем: бухгалтерия, которую невозможно прочитать извне. Node.js, шифрование" width="32%"></a>
 </p>
 
+#### Открытые инструменты
+
+<p>
+  <a href="https://github.com/datadiver-ru/kira-toolbox"><img src="assets/card-toolbox.png" alt="Kira's toolbox: инструменты приватности, чистка фото, проверка пароля по утечкам, аудит автозапуска. Python, PowerShell, MIT" width="48%"></a>
+  <a href="https://t.me/teamcheck_drill_bot/drill"><img src="assets/card-teamcheck.png" alt="Team Check: тренировка по безопасности для команды, 15 ситуаций и слабое место команды. Telegram и браузер" width="48%"></a>
+</p>
+
 #### Лаборатория
 
 <img src="assets/lab.png" alt="Схема домашнего стенда: интернет, файрвол, изолированная домашняя сеть, лабораторный VLAN с виртуалками Kali, Windows 11 и Ubuntu, Адамант проверяет защиту; рядом радиозона: Flipper Zero, тестовая точка Wi-Fi, SDR и FPV-дрон" width="100%">
@@ -40,6 +47,8 @@ FPV-пилот и любитель разбирать устройства, чт
 - 🔎 **проверка защиты** домашней или офисной сети и Windows-машин, только с согласия владельца;
 - 🧩 **open-source**: приватность, шифрование, инструменты для проверки безопасности;
 - 🛸 **FPV и железо**: сборка, настройка, радиосвязь.
+
+Кроме своих проектов делаю сайты, автоматизацию и внутренние инструменты для компаний. Названия клиентов не раскрываю: их данные остаются их данными.
 
 Написать можно в Telegram-канал [Кира · Data Diver](https://t.me/datadiver_ru) или в [LinkedIn](https://www.linkedin.com/in/datadiverru).
 
@@ -71,6 +80,8 @@ An FPV pilot who likes taking devices apart to see how they work and where they 
 
 **Projects:** 🌈 [Opal](https://github.com/datadiver-ru/opal) - anonymous messenger, open source (Rust · Flutter) · 💎 [Adamant](https://github.com/datadiver-ru/adamant) - security check for Windows and your own network (Node.js · PowerShell) · 🔴 [Odem](https://datadiver-ru.github.io/en/odem.html) - accounting that cannot be read from outside (Node.js)
 
-**Open to collaboration:** security checks of home and office networks and Windows machines (with the owner's consent), open-source privacy and security tools, FPV and hardware. Reach out via [LinkedIn](https://www.linkedin.com/in/datadiverru) or the [Telegram channel](https://t.me/datadiver_ru).
+**Open tools:** 🧰 [Kira's toolbox](https://github.com/datadiver-ru/kira-toolbox) - small privacy tools (MIT) · 👥 [Team Check](https://t.me/teamcheck_drill_bot/drill) - a security drill for teams, in Telegram or the browser
+
+**Open to collaboration:** security checks of home and office networks and Windows machines (with the owner's consent), open-source privacy and security tools, FPV and hardware. I also build websites, automation and internal tools for companies; client names stay private. Reach out via [LinkedIn](https://www.linkedin.com/in/datadiverru) or the [Telegram channel](https://t.me/datadiver_ru).
 
 **Elsewhere:** [datadiver-ru.github.io](https://datadiver-ru.github.io/en/) · [github.com/datadiver-ru](https://github.com/datadiver-ru)
