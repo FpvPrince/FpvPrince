@@ -22,9 +22,12 @@ FPV-пилот и любитель разбирать устройства, чт
 #### Проекты
 
 <p>
-  <a href="https://github.com/datadiver-ru/opal"><img src="assets/card-opal.png" alt="Опал: анонимный мессенджер без номера телефона, с Tor внутри. Rust, Flutter" width="32%"></a>
-  <a href="https://github.com/datadiver-ru/adamant"><img src="assets/card-adamant.png" alt="Адамант: проверка защиты Windows и своей сети, ничего не отправляет наружу. Node.js, PowerShell" width="32%"></a>
-  <a href="https://datadiver-ru.github.io/odem.html"><img src="assets/card-odem.png" alt="Одем: бухгалтерия, которую невозможно прочитать извне. Node.js, шифрование" width="32%"></a>
+  <a href="https://github.com/FpvPrince/datadiver"><img src="assets/card-datadiver.png" alt="Data Diver: проверка защиты офисной сети на месте, с живым экраном-радаром для заказчика. Node.js, PowerShell" width="49%"></a>
+  <a href="https://github.com/datadiver-ru/opal"><img src="assets/card-opal.png" alt="Опал: анонимный мессенджер без номера телефона, с Tor внутри. Rust, Flutter" width="49%"></a>
+</p>
+<p>
+  <a href="https://github.com/datadiver-ru/adamant"><img src="assets/card-adamant.png" alt="Адамант: проверка защиты Windows и своей сети, ничего не отправляет наружу. Node.js, PowerShell" width="49%"></a>
+  <a href="https://datadiver-ru.github.io/odem.html"><img src="assets/card-odem.png" alt="Одем: бухгалтерия, которую невозможно прочитать извне. Node.js, шифрование" width="49%"></a>
 </p>
 
 #### Открытые инструменты
@@ -79,7 +82,7 @@ An FPV pilot who likes taking devices apart to see how they work and where they 
 - 🛡️ **Pentesting** - I test defences in my home lab (diagram above): VMs, Wi-Fi, radio. My own gear only.
 - 🔐 **Privacy** - software that works without the cloud and without tracking.
 
-**Projects:** 🌈 [Opal](https://github.com/datadiver-ru/opal) - anonymous messenger, open source (Rust · Flutter) · 💎 [Adamant](https://github.com/datadiver-ru/adamant) - security check for Windows and your own network (Node.js · PowerShell) · 🔴 [Odem](https://datadiver-ru.github.io/en/odem.html) - accounting that cannot be read from outside (Node.js)
+**Projects:** 📡 [Data Diver](https://github.com/FpvPrince/datadiver) - on-site office network security check with a live radar screen for the client (code is private) · 🌈 [Opal](https://github.com/datadiver-ru/opal) - anonymous messenger, open source (Rust · Flutter) · 💎 [Adamant](https://github.com/datadiver-ru/adamant) - security check for Windows and your own network (Node.js · PowerShell) · 🔴 [Odem](https://datadiver-ru.github.io/en/odem.html) - accounting that cannot be read from outside (Node.js)
 
 **Open tools:** 🐬 [Flipper apps](https://github.com/FpvPrince/flipper-apps) - Rune Keeper (a dragon game on your own cards), Card Insight and Jam Watch for Flipper Zero, in C · 🧰 [Kira's toolbox](https://github.com/datadiver-ru/kira-toolbox) - small privacy tools (MIT) · 👥 [Team Check](https://t.me/teamcheck_drill_bot/drill) - a security drill for teams, in Telegram or the browser
 
