@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner.svg"</picture> alt="ISHARADJA - FPV, железо и безопасность: квадрокоптер сверху в рамке захвата на экране FPV-очков, с замком и радаром / ISHARADJA - FPV, hardware and security: a quadcopter seen from above, locked in a targeting frame on an FPV goggles screen, with a padlock and radar" width="100%">
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner.svg" alt="ISHARADJA - FPV, железо и безопасность: квадрокоптер сверху в рамке захвата на экране FPV-очков, с замком и радаром / ISHARADJA - FPV, hardware and security: a quadcopter seen from above, locked in a targeting frame on an FPV goggles screen, with a padlock and radar" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -14,28 +14,28 @@ FPV-пилот и любитель разбирать устройства, чт
 
 | | Чем занимаюсь |
 | :---: | :--- |
-| <img src="assets/ico-fpv.svg" width="32" alt="FPV"> | **FPV.** Собираю и настраиваю квадрокоптеры, летаю. |
-| <img src="assets/ico-rf.svg" width="32" alt="Радио"> | **Железо и радио.** Flipper Zero, Wi-Fi и радиоэфир: смотрю, как устройства общаются между собой и как их от этого защитить. |
-| <img src="assets/ico-pentest.svg" width="32" alt="Пентест"> | **Пентест.** Проверяю защиту на своём домашнем стенде: виртуалки, Wi-Fi, радио. Только своё железо. |
-| <img src="assets/ico-privacy.svg" width="32" alt="Приватность"> | **Приватность.** Пишу программы, которые работают без облака и без слежки. |
+| <img src="assets/ico-fpv.svg" width="32" height="32" alt="FPV"> | **FPV.** Собираю и настраиваю квадрокоптеры, летаю. |
+| <img src="assets/ico-rf.svg" width="32" height="32" alt="Радио"> | **Железо и радио.** Flipper Zero, Wi-Fi и радиоэфир: смотрю, как устройства общаются между собой и как их от этого защитить. |
+| <img src="assets/ico-pentest.svg" width="32" height="32" alt="Пентест"> | **Пентест.** Проверяю защиту на своём домашнем стенде: виртуалки, Wi-Fi, радио. Только своё железо. |
+| <img src="assets/ico-privacy.svg" width="32" height="32" alt="Приватность"> | **Приватность.** Пишу программы, которые работают без облака и без слежки. |
 
 #### Проекты
 
 <p>
-  <a href="https://github.com/FpvPrince/datadiver"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-datadiver-light.svg"><img src="assets/card-datadiver.svg"</picture> alt="Data Diver: проверка защиты офисной сети на месте, с живым экраном-радаром для заказчика. Node.js, PowerShell" width="49%"></a>
-  <a href="https://github.com/datadiver-ru/opal"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-opal-light.svg"><img src="assets/card-opal.svg"</picture> alt="Опал: анонимный мессенджер без номера телефона, с Tor внутри. Rust, Flutter" width="49%"></a>
+  <a href="https://github.com/FpvPrince/datadiver"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-datadiver-light.svg"><img src="assets/card-datadiver.svg" alt="Data Diver: проверка защиты офисной сети на месте, с живым экраном-радаром для заказчика. Node.js, PowerShell" width="49%"></picture></a>
+  <a href="https://github.com/datadiver-ru/opal"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-opal-light.svg"><img src="assets/card-opal.svg" alt="Опал: анонимный мессенджер без номера телефона, с Tor внутри. Rust, Flutter" width="49%"></picture></a>
 </p>
 <p>
-  <a href="https://github.com/datadiver-ru/adamant"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-adamant-light.svg"><img src="assets/card-adamant.svg"</picture> alt="Адамант: проверка защиты Windows и своей сети, ничего не отправляет наружу. Node.js, PowerShell" width="49%"></a>
-  <a href="https://datadiver-ru.github.io/odem.html"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-odem-light.svg"><img src="assets/card-odem.svg"</picture> alt="Одем: бухгалтерия, которую невозможно прочитать извне. Node.js, шифрование" width="49%"></a>
+  <a href="https://github.com/datadiver-ru/adamant"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-adamant-light.svg"><img src="assets/card-adamant.svg" alt="Адамант: проверка защиты Windows и своей сети, ничего не отправляет наружу. Node.js, PowerShell" width="49%"></picture></a>
+  <a href="https://datadiver-ru.github.io/odem.html"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-odem-light.svg"><img src="assets/card-odem.svg" alt="Одем: бухгалтерия, которую невозможно прочитать извне. Node.js, шифрование" width="49%"></picture></a>
 </p>
 
 #### Открытые инструменты
 
 <p>
-  <a href="https://github.com/FpvPrince/flipper-apps"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-flipper-light.svg"><img src="assets/card-flipper.svg"</picture> alt="Flipper apps: игра Rune Keeper (дракон на рунах из своих карт), Card Insight (что знает твоя карта) и Jam Watch (детектор глушилки). C, NFC, Sub-GHz" width="32%"></a>
-  <a href="https://github.com/datadiver-ru/kira-toolbox"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-toolbox-light.svg"><img src="assets/card-toolbox.svg"</picture> alt="Kira's toolbox: инструменты приватности, чистка фото, проверка пароля по утечкам, аудит автозапуска. Python, PowerShell, MIT" width="32%"></a>
-  <a href="https://t.me/teamcheck_drill_bot/drill"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-teamcheck-light.svg"><img src="assets/card-teamcheck.svg"</picture> alt="Team Check: тренировка по безопасности для команды, 15 ситуаций и слабое место команды. Telegram и браузер" width="32%"></a>
+  <a href="https://github.com/FpvPrince/flipper-apps"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-flipper-light.svg"><img src="assets/card-flipper.svg" alt="Flipper apps: игра Rune Keeper (дракон на рунах из своих карт), Card Insight (что знает твоя карта) и Jam Watch (детектор глушилки). C, NFC, Sub-GHz" width="32%"></picture></a>
+  <a href="https://github.com/datadiver-ru/kira-toolbox"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-toolbox-light.svg"><img src="assets/card-toolbox.svg" alt="Kira's toolbox: инструменты приватности, чистка фото, проверка пароля по утечкам, аудит автозапуска. Python, PowerShell, MIT" width="32%"></picture></a>
+  <a href="https://t.me/teamcheck_drill_bot/drill"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-teamcheck-light.svg"><img src="assets/card-teamcheck.svg" alt="Team Check: тренировка по безопасности для команды, 15 ситуаций и слабое место команды. Telegram и браузер" width="32%"></picture></a>
 </p>
 
 #### Лаборатория
