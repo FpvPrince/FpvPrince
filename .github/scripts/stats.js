@@ -49,28 +49,33 @@ const COLORS = {
   console.log(`repos=${stat.repos} langs=${stat.langs} last=${last}`);
 })().catch((e) => { console.error(e.message); process.exit(1); });
 
+// палитра AXIOM RITE: фиолетовый, слоновая кость и их оттенки, «Другие» – графит
+const PAL = (light) => light
+  ? ['#7a63a8', '#A18ACB', '#0A0A0C', '#c9bce3', '#4b3f6e', '#8a8994', '#c9c8c2']
+  : ['#A18ACB', '#ECEBE6', '#7a63a8', '#c9bce3', '#4b3f6e', '#8a8994', '#33333d'];
+
 function esc(s) { return String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])); }
 
 function render(top, total, stat, light) {
   const T = light
-    ? { bg1: '#ffffff', bg2: '#eceff3', line: '#d8dde3', ink: '#1b2027', mut: '#6b7480', acc: '#108f7c', track: '#e3e7ec' }
-    : { bg1: '#1b2027', bg2: '#0b0d10', line: '#262c34', ink: '#eceef1', mut: '#7f8893', acc: '#5ee6d0', track: '#1d2229' };
+    ? { bg1: '#ECEBE6', bg2: '#ECEBE6', line: '#cfccc4', ink: '#0A0A0C', mut: '#5c5b66', acc: '#7a63a8', track: '#dcdad3' }
+    : { bg1: '#0A0A0C', bg2: '#0A0A0C', line: '#24242C', ink: '#ECEBE6', mut: '#9a99a3', acc: '#A18ACB', track: '#24242C' };
   const W = 600, Hh = 230, x0 = 36, bw = W - 72;
   let x = x0;
   const segs = top.map(([k, v], i) => {
     const w = Math.max(2, (v / total) * bw);
-    const s = `<rect class="seg" style="animation-delay:${(i * 0.12).toFixed(2)}s" x="${x.toFixed(1)}" y="96" width="${w.toFixed(1)}" height="12" fill="${COLORS[k] || '#8a8f99'}"/>`;
+    const s = `<rect class="seg" style="animation-delay:${(i * 0.12).toFixed(2)}s" x="${x.toFixed(1)}" y="96" width="${w.toFixed(1)}" height="12" fill="${PAL(light)[i]}"/>`;
     x += w;
     return s;
   }).join('');
   const legend = top.map(([k, v], i) => {
     const col = i % 3, row = Math.floor(i / 3);
     const lx = x0 + col * 180, ly = 140 + row * 26;
-    return `<g class="leg" style="animation-delay:${(0.4 + i * 0.08).toFixed(2)}s"><circle cx="${lx + 5}" cy="${ly - 4}" r="5" fill="${COLORS[k] || '#8a8f99'}"/><text x="${lx + 16}" y="${ly}" fill="${T.ink}">${esc(k)} <tspan fill="${T.mut}">${((v / total) * 100).toFixed(1)}%</tspan></text></g>`;
+    return `<g class="leg" style="animation-delay:${(0.4 + i * 0.08).toFixed(2)}s"><circle cx="${lx + 5}" cy="${ly - 4}" r="5" fill="${PAL(light)[i]}"/><text x="${lx + 16}" y="${ly}" fill="${T.ink}">${esc(k)} <tspan fill="${T.mut}">${((v / total) * 100).toFixed(1)}%</tspan></text></g>`;
   }).join('');
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${Hh}" width="${W}" height="${Hh}" role="img" aria-label="Языки открытых проектов">
 <style>
-text{font:500 13px 'Cascadia Mono',Consolas,'SFMono-Regular',Menlo,monospace}
+text{font:500 13px Manrope,'Segoe UI',system-ui,-apple-system,Arial,sans-serif}
 .k{font-size:12px;letter-spacing:.22em}
 .seg{transform-box:fill-box;transform-origin:left center;animation:grow .9s cubic-bezier(.2,.7,.2,1) both}
 @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
@@ -79,8 +84,8 @@ text{font:500 13px 'Cascadia Mono',Consolas,'SFMono-Regular',Menlo,monospace}
 </style>
 <defs><radialGradient id="bg" cx=".85" cy=".2" r="1"><stop offset="0" stop-color="${T.bg1}"/><stop offset="1" stop-color="${T.bg2}"/></radialGradient>
 <clipPath id="bar"><rect x="${x0}" y="96" width="${bw}" height="12" rx="6"/></clipPath></defs>
-<rect x=".5" y=".5" width="${W - 1}" height="${Hh - 1}" rx="22" fill="url(#bg)" stroke="${T.line}"/>
-<text class="k" x="${x0}" y="46" fill="${T.acc}">ЯЗЫКИ · ОТКРЫТЫЕ ПРОЕКТЫ</text>
+<rect x=".5" y=".5" width="${W - 1}" height="${Hh - 1}" rx="20" fill="url(#bg)" stroke="${T.line}"/>
+<text class="k" x="${x0}" y="46" fill="${T.acc}">LANGUAGES · ЯЗЫКИ ОТКРЫТЫХ ПРОЕКТОВ</text>
 <text x="${x0}" y="74" fill="${T.mut}">${stat.repos} репозиториев · ${stat.langs} языков · обновлено ${esc(stat.last)}</text>
 <rect x="${x0}" y="96" width="${bw}" height="12" rx="6" fill="${T.track}"/>
 <g clip-path="url(#bar)">${segs}</g>

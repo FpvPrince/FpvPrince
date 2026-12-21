@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner.svg" alt="ISHARADJA - FPV, железо и безопасность: квадрокоптер сверху в рамке захвата на экране FPV-очков, с замком и радаром / ISHARADJA - FPV, hardware and security: a quadcopter seen from above, locked in a targeting frame on an FPV goggles screen, with a padlock and radar" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner.svg" alt="AXIOM RITE – Order within chaos. ISHARADJA: системы, интеллект и безопасность / systems, intelligence and security" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -10,16 +10,16 @@
 
 ### Привет, я ISHARADJA
 
-FPV-пилот и любитель разбирать устройства, чтобы понять, как они работают и где у них слабые места. Это любопытство я превращаю в программы: в [Data Diver](https://github.com/datadiver-ru) делаю софт, который защищает данные и сам не может их прочитать.
+AXIOM RITE – моя компания. Мы превращаем сложные задачи в надёжные решения: пишем программы, которые защищают данные и сами не могут их прочитать, и проверяем, где защита держит, а где нет.
 
-| &emsp;&emsp;&emsp; | Чем занимаюсь |
+| &emsp;&emsp;&emsp; | Направления |
 | :---: | :--- |
-| <img src="assets/ico-fpv.svg" width="32" height="32" alt="FPV"> | **FPV.** Собираю и настраиваю квадрокоптеры, летаю. |
-| <img src="assets/ico-rf.svg" width="32" height="32" alt="Радио"> | **Железо и радио.** Flipper Zero, Wi-Fi и радиоэфир: смотрю, как устройства общаются между собой и как их от этого защитить. |
-| <img src="assets/ico-pentest.svg" width="32" height="32" alt="Пентест"> | **Пентест.** Проверяю защиту на своём домашнем стенде: виртуалки, Wi-Fi, радио. Только своё железо. |
-| <img src="assets/ico-privacy.svg" width="32" height="32" alt="Приватность"> | **Приватность.** Пишу программы, которые работают без облака и без слежки. |
+| <img src="assets/ico-systems.svg" width="32" height="32" alt="Systems"> | **Systems.** Программы и автоматизация для бизнеса: сайты, внутренние инструменты, зашифрованная бухгалтерия Одем. |
+| <img src="assets/ico-intelligence.svg" width="32" height="32" alt="Intelligence"> | **Intelligence.** Помощники и автоматизация, которые берут рутину на себя, и тренировки команды по безопасности. |
+| <img src="assets/ico-security.svg" width="32" height="32" alt="Security"> | **Security.** Проверка защиты сетей и Windows, приватные инструменты: Data Diver, Адамант, Опал. |
+| <img src="assets/ico-personal.svg" width="32" height="32" alt="FPV"> | **Лично.** FPV-квадрокоптеры, железо и радио, Flipper Zero. Всё проверяю на своём стенде и только на своём железе. |
 
-#### Проекты
+#### Продукты
 
 <p>
   <a href="https://github.com/FpvPrince/datadiver"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-datadiver-light.svg"><img src="assets/card-datadiver.svg" alt="Data Diver: проверка защиты офисной сети на месте, с живым экраном-радаром для заказчика. Node.js, PowerShell" width="49%"></picture></a>
@@ -40,32 +40,32 @@ FPV-пилот и любитель разбирать устройства, чт
 
 #### Лаборатория
 
-<img src="assets/lab.png" alt="Схема домашнего стенда: интернет, файрвол, изолированная домашняя сеть, лабораторный VLAN с виртуалками Kali, Windows 11 и Ubuntu, Адамант проверяет защиту; рядом радиозона: Flipper Zero, тестовая точка Wi-Fi, SDR и FPV-дрон" width="100%">
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/lab-light.png"><img src="assets/lab.png" alt="Схема домашнего стенда: интернет, файрвол, изолированная домашняя сеть, лабораторный VLAN с виртуалками Kali, Windows 11 и Ubuntu, Адамант проверяет защиту; рядом радиозона: Flipper Zero, тестовая точка Wi-Fi, SDR и FPV-дрон" width="100%"></picture>
 
 Всё, что тестирую, живёт здесь: отдельная сеть за файрволом, свои виртуалки и своё радиооборудование. Чужие сети и устройства не трогаю.
 
 #### Сотрудничество
 
-Открыт к совместной работе:
+Открыты к совместной работе:
 
-- 🔎 **проверка защиты** домашней или офисной сети и Windows-машин, только с согласия владельца;
-- 🧩 **open-source**: приватность, шифрование, инструменты для проверки безопасности;
-- 🛸 **FPV и железо**: сборка, настройка, радиосвязь.
+- **проверка защиты** офисной сети и Windows-машин, только с согласия владельца;
+- **программы и автоматизация** для компаний: сайты, внутренние инструменты, помощники;
+- **open source**: приватность, шифрование, инструменты для проверки безопасности.
 
-Кроме своих проектов делаю сайты, автоматизацию и внутренние инструменты для компаний. Названия клиентов не раскрываю: их данные остаются их данными.
+Названия клиентов не раскрываем: их данные остаются их данными.
 
 Написать можно в Telegram-канал [Кира · Data Diver](https://t.me/datadiver_ru) или в [LinkedIn](https://www.linkedin.com/in/datadiverru).
 
 #### Инструменты
 
-![Rust](https://img.shields.io/badge/Rust-1b1f24?style=flat-square&logo=rust&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-1b1f24?style=flat-square&logo=flutter&logoColor=54C5F8)
-![Dart](https://img.shields.io/badge/Dart-1b1f24?style=flat-square&logo=dart&logoColor=0175C2)
-![Node.js](https://img.shields.io/badge/Node.js-1b1f24?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
-![PowerShell](https://img.shields.io/badge/PowerShell-1b1f24?style=flat-square)
-![Python](https://img.shields.io/badge/Python-1b1f24?style=flat-square&logo=python&logoColor=FFD43B)
-![Tor](https://img.shields.io/badge/Tor-1b1f24?style=flat-square&logo=torproject&logoColor=B48FE0)
-![Flipper Zero](https://img.shields.io/badge/Flipper_Zero-1b1f24?style=flat-square&labelColor=1b1f24)
+![Rust](https://img.shields.io/badge/Rust-24242C?style=flat-square&logo=rust&logoColor=A18ACB)
+![Flutter](https://img.shields.io/badge/Flutter-24242C?style=flat-square&logo=flutter&logoColor=A18ACB)
+![Dart](https://img.shields.io/badge/Dart-24242C?style=flat-square&logo=dart&logoColor=A18ACB)
+![Node.js](https://img.shields.io/badge/Node.js-24242C?style=flat-square&logo=nodedotjs&logoColor=A18ACB)
+![PowerShell](https://img.shields.io/badge/PowerShell-24242C?style=flat-square)
+![Python](https://img.shields.io/badge/Python-24242C?style=flat-square&logo=python&logoColor=A18ACB)
+![Tor](https://img.shields.io/badge/Tor-24242C?style=flat-square&logo=torproject&logoColor=A18ACB)
+![Flipper Zero](https://img.shields.io/badge/Flipper_Zero-24242C?style=flat-square)
 
 #### Языки и активность
 
@@ -84,18 +84,20 @@ FPV-пилот и любитель разбирать устройства, чт
 
 ### Hi, I'm ISHARADJA
 
-An FPV pilot who likes taking devices apart to see how they work and where they break. I turn that curiosity into software: at [Data Diver](https://github.com/datadiver-ru) I build tools that protect your data and cannot read it themselves.
+AXIOM RITE is my company. We turn complex problems into reliable solutions: software that protects data and cannot read it itself, and checks that show where defences hold and where they don't.
 
-- 🛸 **FPV** - I build and tune quadcopters, and fly them.
-- 📡 **Hardware and radio** - Flipper Zero, Wi-Fi and RF: how devices talk to each other, and how to protect them from it.
-- 🛡️ **Pentesting** - I test defences in my home lab (diagram above): VMs, Wi-Fi, radio. My own gear only.
-- 🔐 **Privacy** - software that works without the cloud and without tracking.
+| &emsp;&emsp;&emsp; | Directions |
+| :---: | :--- |
+| <img src="assets/ico-systems.svg" width="32" height="32" alt="Systems"> | **Systems.** Software and automation for business: websites, internal tools, Odem encrypted accounting. |
+| <img src="assets/ico-intelligence.svg" width="32" height="32" alt="Intelligence"> | **Intelligence.** Assistants and automation that take routine work off people, and security drills for teams. |
+| <img src="assets/ico-security.svg" width="32" height="32" alt="Security"> | **Security.** Network and Windows security checks, private tools: Data Diver, Adamant, Opal. |
+| <img src="assets/ico-personal.svg" width="32" height="32" alt="FPV"> | **Personal.** FPV quadcopters, hardware and radio, Flipper Zero. Everything is tested in my own lab, on my own gear only. |
 
-**Projects:** 📡 [Data Diver](https://github.com/FpvPrince/datadiver) - on-site office network security check with a live radar screen for the client (code is private) · 🌈 [Opal](https://github.com/datadiver-ru/opal) - anonymous messenger, open source (Rust · Flutter) · 💎 [Adamant](https://github.com/datadiver-ru/adamant) - security check for Windows and your own network (Node.js · PowerShell) · 🔴 [Odem](https://datadiver-ru.github.io/en/odem.html) - accounting that cannot be read from outside (Node.js)
+**Products:** [Data Diver](https://github.com/FpvPrince/datadiver) – on-site office network security check with a live radar screen for the client (code is private) · [Opal](https://github.com/datadiver-ru/opal) – anonymous messenger, open source (Rust · Flutter) · [Adamant](https://github.com/datadiver-ru/adamant) – security check for Windows and your own network (Node.js · PowerShell) · [Odem](https://datadiver-ru.github.io/en/odem.html) – accounting that cannot be read from outside (Node.js)
 
-**Open tools:** 🐬 [Flipper apps](https://github.com/FpvPrince/flipper-apps) - Rune Keeper (a dragon game on your own cards), Card Insight and Jam Watch for Flipper Zero, in C · 🧰 [Kira's toolbox](https://github.com/datadiver-ru/kira-toolbox) - small privacy tools (MIT) · 👥 [Team Check](https://t.me/teamcheck_drill_bot/drill) - a security drill for teams, in Telegram or the browser
+**Open tools:** [Flipper apps](https://github.com/FpvPrince/flipper-apps) – Rune Keeper, Card Insight and Jam Watch for Flipper Zero, in C · [Kira's toolbox](https://github.com/datadiver-ru/kira-toolbox) – small privacy tools (MIT) · [Team Check](https://t.me/teamcheck_drill_bot/drill) – a security drill for teams, in Telegram or the browser
 
-**Open to collaboration:** security checks of home and office networks and Windows machines (with the owner's consent), open-source privacy and security tools, FPV and hardware. I also build websites, automation and internal tools for companies; client names stay private. Reach out via [LinkedIn](https://www.linkedin.com/in/datadiverru) or the [Telegram channel](https://t.me/datadiver_ru).
+**Open to collaboration:** security checks of office networks and Windows machines (with the owner's consent), software and automation for companies, open-source privacy and security tools. Client names stay private. Reach out via [LinkedIn](https://www.linkedin.com/in/datadiverru) or the [Telegram channel](https://t.me/datadiver_ru).
 
 **Elsewhere:** [datadiver-ru.github.io](https://datadiver-ru.github.io/en/) · [github.com/datadiver-ru](https://github.com/datadiver-ru)
 
