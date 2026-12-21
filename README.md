@@ -33,9 +33,10 @@ AXIOM RITE – моя компания. Мы превращаем сложные
 #### Открытые инструменты
 
 <p>
-  <a href="https://github.com/FpvPrince/flipper-apps"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-flipper-light.svg"><img src="assets/card-flipper.svg" alt="Flipper apps: игра Rune Keeper (дракон на рунах из своих карт), Card Insight (что знает твоя карта) и Jam Watch (детектор глушилки). C, NFC, Sub-GHz" width="32%"></picture></a>
-  <a href="https://github.com/datadiver-ru/kira-toolbox"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-toolbox-light.svg"><img src="assets/card-toolbox.svg" alt="Kira's toolbox: инструменты приватности, чистка фото, проверка пароля по утечкам, аудит автозапуска. Python, PowerShell, MIT" width="32%"></picture></a>
-  <a href="https://t.me/teamcheck_drill_bot/drill"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-teamcheck-light.svg"><img src="assets/card-teamcheck.svg" alt="Team Check: тренировка по безопасности для команды, 15 ситуаций и слабое место команды. Telegram и браузер" width="32%"></picture></a>
+  <a href="https://github.com/FpvPrince/flipper-apps"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-flipper-light.svg"><img src="assets/card-flipper.svg" alt="Flipper apps: игра Rune Keeper (дракон на рунах из своих карт), Card Insight (что знает твоя карта) и Jam Watch (детектор глушилки). C, NFC, Sub-GHz" width="49%"></picture></a>
+  <a href="https://github.com/datadiver-ru/kira-toolbox"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-toolbox-light.svg"><img src="assets/card-toolbox.svg" alt="Kira's toolbox: инструменты приватности, чистка фото, проверка пароля по утечкам, аудит автозапуска. Python, PowerShell, MIT" width="49%"></picture></a><br>
+  <a href="https://t.me/teamcheck_drill_bot/drill"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-teamcheck-light.svg"><img src="assets/card-teamcheck.svg" alt="Team Check: тренировка по безопасности для команды, 15 ситуаций и слабое место команды. Telegram и браузер" width="49%"></picture></a>
+  <a href="https://github.com/FpvPrince/gamedev-nexus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-nexus-light.svg"><img src="assets/card-nexus.svg" alt="GAMEDEV NEXUS — 254 ресурса для разработки игр, включая плагины Godot и Blender, ассеты и 67 навыков для ИИ. Поиск работает офлайн." width="49%"></picture></a>
 </p>
 
 #### Лаборатория
@@ -95,7 +96,7 @@ AXIOM RITE is my company. We turn complex problems into reliable solutions: soft
 
 **Products:** [Data Diver](https://github.com/FpvPrince/datadiver) – on-site office network security check with a live radar screen for the client (code is private) · [Opal](https://github.com/datadiver-ru/opal) – anonymous messenger, open source (Rust · Flutter) · [Adamant](https://github.com/datadiver-ru/adamant) – security check for Windows and your own network (Node.js · PowerShell) · [Odem](https://datadiver-ru.github.io/en/odem.html) – accounting that cannot be read from outside (Node.js)
 
-**Open tools:** [Flipper apps](https://github.com/FpvPrince/flipper-apps) – Rune Keeper, Card Insight and Jam Watch for Flipper Zero, in C · [Kira's toolbox](https://github.com/datadiver-ru/kira-toolbox) – small privacy tools (MIT) · [Team Check](https://t.me/teamcheck_drill_bot/drill) – a security drill for teams, in Telegram or the browser
+**Open tools:** [Flipper apps](https://github.com/FpvPrince/flipper-apps) – Rune Keeper, Card Insight and Jam Watch for Flipper Zero, in C · [Kira's toolbox](https://github.com/datadiver-ru/kira-toolbox) – small privacy tools (MIT) · [Team Check](https://t.me/teamcheck_drill_bot/drill) – a security drill for teams, in Telegram or the browser · [GameDev Nexus](https://github.com/FpvPrince/gamedev-nexus) – 254 resources for game developers, including Godot and Blender add-ons, assets and 67 agent skills, with offline search
 
 **Open to collaboration:** security checks of office networks and Windows machines (with the owner's consent), software and automation for companies, open-source privacy and security tools. Client names stay private. Reach out via [LinkedIn](https://www.linkedin.com/in/datadiverru) or the [Telegram channel](https://t.me/datadiver_ru).
 
