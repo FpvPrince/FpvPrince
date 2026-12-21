@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Приватность">
+<style>.sh{animation:sh 3.2s ease-in-out infinite}@keyframes sh{0%,15%{transform:translate(0,-5px)}35%,85%{transform:translate(0,0)}100%{transform:translate(0,-5px)}}
+.kh{animation:kh 3.2s ease-in-out infinite}@keyframes kh{0%,25%{fill:#7a8591}40%,80%{fill:#ffb487}100%{fill:#7a8591}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+<path class="sh" d="M16 22 V16 A8 8 0 0 1 32 16 V22" fill="none" stroke="#ff8a3d" stroke-width="3.2" stroke-linecap="round"/>
+<rect x="11" y="21" width="26" height="20" rx="5" fill="#ff8a3d"/>
+<circle class="kh" cx="24" cy="29.5" r="3" fill="#7a8591"/><rect x="22.8" y="30" width="2.4" height="6" rx="1.2" fill="#1b2027" fill-opacity=".55"/></svg>
