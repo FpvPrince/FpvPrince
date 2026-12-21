@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="ISHARADJA - FPV, железо и безопасность: квадрокоптер сверху в рамке захвата на экране FPV-очков, с замком и радаром / ISHARADJA - FPV, hardware and security: a quadcopter seen from above, locked in a targeting frame on an FPV goggles screen, with a padlock and radar" width="100%">
+  <img src="assets/banner.svg" alt="ISHARADJA - FPV, железо и безопасность: квадрокоптер сверху в рамке захвата на экране FPV-очков, с замком и радаром / ISHARADJA - FPV, hardware and security: a quadcopter seen from above, locked in a targeting frame on an FPV goggles screen, with a padlock and radar" width="100%">
 </p>
 
 <p align="center">
@@ -22,20 +22,20 @@ FPV-пилот и любитель разбирать устройства, чт
 #### Проекты
 
 <p>
-  <a href="https://github.com/FpvPrince/datadiver"><img src="assets/card-datadiver.png" alt="Data Diver: проверка защиты офисной сети на месте, с живым экраном-радаром для заказчика. Node.js, PowerShell" width="49%"></a>
-  <a href="https://github.com/datadiver-ru/opal"><img src="assets/card-opal.png" alt="Опал: анонимный мессенджер без номера телефона, с Tor внутри. Rust, Flutter" width="49%"></a>
+  <a href="https://github.com/FpvPrince/datadiver"><img src="assets/card-datadiver.svg" alt="Data Diver: проверка защиты офисной сети на месте, с живым экраном-радаром для заказчика. Node.js, PowerShell" width="49%"></a>
+  <a href="https://github.com/datadiver-ru/opal"><img src="assets/card-opal.svg" alt="Опал: анонимный мессенджер без номера телефона, с Tor внутри. Rust, Flutter" width="49%"></a>
 </p>
 <p>
-  <a href="https://github.com/datadiver-ru/adamant"><img src="assets/card-adamant.png" alt="Адамант: проверка защиты Windows и своей сети, ничего не отправляет наружу. Node.js, PowerShell" width="49%"></a>
-  <a href="https://datadiver-ru.github.io/odem.html"><img src="assets/card-odem.png" alt="Одем: бухгалтерия, которую невозможно прочитать извне. Node.js, шифрование" width="49%"></a>
+  <a href="https://github.com/datadiver-ru/adamant"><img src="assets/card-adamant.svg" alt="Адамант: проверка защиты Windows и своей сети, ничего не отправляет наружу. Node.js, PowerShell" width="49%"></a>
+  <a href="https://datadiver-ru.github.io/odem.html"><img src="assets/card-odem.svg" alt="Одем: бухгалтерия, которую невозможно прочитать извне. Node.js, шифрование" width="49%"></a>
 </p>
 
 #### Открытые инструменты
 
 <p>
-  <a href="https://github.com/FpvPrince/flipper-apps"><img src="assets/card-flipper.png" alt="Flipper apps: игра Rune Keeper (дракон на рунах из своих карт), Card Insight (что знает твоя карта) и Jam Watch (детектор глушилки). C, NFC, Sub-GHz" width="32%"></a>
-  <a href="https://github.com/datadiver-ru/kira-toolbox"><img src="assets/card-toolbox.png" alt="Kira's toolbox: инструменты приватности, чистка фото, проверка пароля по утечкам, аудит автозапуска. Python, PowerShell, MIT" width="32%"></a>
-  <a href="https://t.me/teamcheck_drill_bot/drill"><img src="assets/card-teamcheck.png" alt="Team Check: тренировка по безопасности для команды, 15 ситуаций и слабое место команды. Telegram и браузер" width="32%"></a>
+  <a href="https://github.com/FpvPrince/flipper-apps"><img src="assets/card-flipper.svg" alt="Flipper apps: игра Rune Keeper (дракон на рунах из своих карт), Card Insight (что знает твоя карта) и Jam Watch (детектор глушилки). C, NFC, Sub-GHz" width="32%"></a>
+  <a href="https://github.com/datadiver-ru/kira-toolbox"><img src="assets/card-toolbox.svg" alt="Kira's toolbox: инструменты приватности, чистка фото, проверка пароля по утечкам, аудит автозапуска. Python, PowerShell, MIT" width="32%"></a>
+  <a href="https://t.me/teamcheck_drill_bot/drill"><img src="assets/card-teamcheck.svg" alt="Team Check: тренировка по безопасности для команды, 15 ситуаций и слабое место команды. Telegram и браузер" width="32%"></a>
 </p>
 
 #### Лаборатория
