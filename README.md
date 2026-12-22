@@ -10,7 +10,7 @@
 
 ### Привет, я ISHARADJA
 
-AXIOM RITE – моя компания. Мы превращаем сложные задачи в надёжные решения: пишем программы, которые защищают данные и сами не могут их прочитать, и проверяем, где защита держит, а где нет.
+В AXIOM RITE мы разрабатываем программы для защиты данных и проверяем безопасность компьютеров и сетей. Здесь я делюсь нашими разработками и личными экспериментами.
 
 | &emsp;&emsp;&emsp; | Направления |
 | :---: | :--- |
@@ -85,7 +85,7 @@ AXIOM RITE – моя компания. Мы превращаем сложные
 
 ### Hi, I'm ISHARADJA
 
-AXIOM RITE is my company. We turn complex problems into reliable solutions: software that protects data and cannot read it itself, and checks that show where defences hold and where they don't.
+At AXIOM RITE, we build tools to protect data and test the security of computers and networks. Here I share our work alongside my own experiments.
 
 | &emsp;&emsp;&emsp; | Directions |
 | :---: | :--- |
