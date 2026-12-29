@@ -8,9 +8,13 @@
 
 Manage a coastal town and lead your troops at sea. When the ships draw alongside each other, the camera moves behind a fighter on deck.
 
-> Только кадры игры. Доступ к сборкам и исходному коду закрыт.
+> Доступ к сборкам и исходному коду закрыт.
 >
-> Screenshots only. Builds and source code are private.
+> Builds and source code are private.
+
+### Поединок капитана · Captain’s duel
+
+<p align="center"><img src="gameplay.gif" width="640" alt="Поединок капитана · Captain’s duel"></p>
 
 ### Абордаж · Boarding action
 

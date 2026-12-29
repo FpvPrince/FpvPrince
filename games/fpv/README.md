@@ -8,9 +8,13 @@
 
 Follow a flight of aircraft down the river, watch a dogfight from the cockpit, then see the valley from a tank.
 
-> Только кадры игры. Доступ к сборкам и исходному коду закрыт.
+> Доступ к сборкам и исходному коду закрыт.
 >
-> Screenshots only. Builds and source code are private.
+> Builds and source code are private.
+
+### Полёт над деревней · Helicopter flyover
+
+<p align="center"><img src="gameplay.gif" width="640" alt="Полёт над деревней · Helicopter flyover"></p>
 
 ### Звено над рекой · River flight
 
