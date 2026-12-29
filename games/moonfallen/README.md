@@ -2,9 +2,9 @@
 
 # MOONFALLEN · Sovereigns
 
-**В разработке · In development** &nbsp; / &nbsp; Codex + Claude
+**В разработке · In development**
 
-[![MOONFALLEN · Sovereigns — смотреть трейлер / Watch trailer](trailer.jpg)](https://fpvprince.github.io/FpvPrince/)
+[![MOONFALLEN · Sovereigns - смотреть трейлер / Watch trailer](trailer.jpg)](https://fpvprince.github.io/FpvPrince/)
 
 <p align="center"><a href="https://fpvprince.github.io/FpvPrince/"><b>▶ Смотреть трейлер / Watch trailer</b></a> · 1080p · 57 s</p>
 

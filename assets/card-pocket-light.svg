@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Pocket — бюджет для двоих">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="640" viewBox="0 0 1200 640" role="img" aria-label="Pocket - бюджет для двоих">
 <style>.coin{animation:drop 5s ease-in-out infinite}@keyframes drop{0%,42%,100%{transform:translateY(0)}63%{transform:translateY(74px);opacity:1}68%{opacity:0}70%{transform:translateY(-25px);opacity:0}90%{transform:translateY(0);opacity:1}}
 .orbit{animation:spin 28s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@media(prefers-reduced-motion:reduce){.orbit{animation:none}}</style>
 <rect x="1.5" y="1.5" width="1197" height="637" rx="38" stroke="#cfccc3" stroke-width="3" fill="#edebe6"/>

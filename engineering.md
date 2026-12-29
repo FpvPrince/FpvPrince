@@ -50,7 +50,7 @@
 
 **Задача.** За минуту показать связь между жизнью города, командованием войсками и боем от лица героя.
 
-**Моя роль.** Я задал тему трейлера, оценил первый монтаж и попросил изменить характер ударов. В работе над игрой участвовали Claude и Codex. Для витрины я выбрал кадр с мушкетёрами у реки, где одновременно видны строй, переправа и противник.
+**Моя роль.** Я задал тему трейлера, оценил первый монтаж и попросил изменить характер ударов. Для витрины я выбрал кадр с мушкетёрами у реки, где одновременно видны строй, переправа и противник.
 
 **Проверка.** Сравните город в начале и после набега на 46-й секунде. С 33-й секунды общий план кораблей сменяется схваткой на сходнях. Музыка и дополнительные звуки ударов относятся к монтажу. Для веб-версии сохранены 1 722 кадра и звуковая дорожка, проверены запуск и перемотка.
 
@@ -62,7 +62,7 @@
 
 **Задача.** Передать скорость полёта и сохранить ориентиры при смене камеры.
 
-**Решение.** Внешняя камера показывает взаимное положение самолётов. Из кабины горизонт и приборы помогают оценить направление полёта. На земле масштаб виден по дороге, домам и технике. Река связывает эти ракурсы. Реализацию проекта в Unreal Engine ведёт Claude.
+**Решение.** Внешняя камера показывает взаимное положение самолётов. Из кабины горизонт и приборы помогают оценить направление полёта. На земле масштаб виден по дороге, домам и технике. Река связывает эти ракурсы.
 
 [Сравнить виды из кабины, с воздуха и с земли](https://github.com/FpvPrince/fpv-game-showcase).
 
@@ -79,4 +79,4 @@
 | [GameDev Nexus](https://github.com/FpvPrince/gamedev-nexus) | I organized 257 resources in an offline catalog with filters for license, version and test status. Users can preview installation plans. |
 | [Flipper Apps](https://github.com/FpvPrince/flipper-apps) | Three separate C applications cover gameplay, card information and radio interference monitoring. Source and screenshots are public. |
 | [MOONFALLEN](https://fpvprince.github.io/FpvPrince/) | I directed the trailer brief and reviewed the combat audio. Compare the town before and after the raid. Music and some impacts were added in postproduction. |
-| [FPV Game](https://github.com/FpvPrince/fpv-game-showcase) | The river anchors the scene across formation, cockpit and ground views. Claude handles implementation in Unreal Engine. |
+| [FPV Game](https://github.com/FpvPrince/fpv-game-showcase) | The river anchors the scene across formation, cockpit and ground views. |

@@ -1,5 +1,5 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner.svg" alt="AXIOM RITE – Order within chaos. ISHARADJA: системы, интеллект и безопасность / systems, intelligence and security" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner.svg" alt="AXIOM RITE - Order within chaos. ISHARADJA: системы, интеллект и безопасность / systems, intelligence and security" width="100%"></picture>
 </p>
 
 <p align="center">
@@ -20,11 +20,11 @@
 
 <p align="center">
   <a href="https://github.com/FpvPrince/datadiver"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-datadiver-light.svg"><img src="assets/card-datadiver.svg" alt="Data Diver: проверка защиты офисной сети на месте, с живым экраном-радаром для заказчика. Node.js, PowerShell" width="49%"></picture></a>
-  <a href="https://github.com/FpvPrince/pocket-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-pocket-light.svg"><img src="assets/card-pocket.svg" alt="Pocket — бюджет для двоих. Общий лимит на день с учётом счетов до зарплаты. PWA и Telegram" width="49%"></picture></a>
+  <a href="https://github.com/FpvPrince/pocket-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-pocket-light.svg"><img src="assets/card-pocket.svg" alt="Pocket - бюджет для двоих. Общий лимит на день с учётом счетов до зарплаты. PWA и Telegram" width="49%"></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/FpvPrince/gamedev-nexus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-nexus-light.svg"><img src="assets/card-nexus.svg" alt="GAMEDEV NEXUS — 257 ресурсов для разработки игр, включая плагины Godot и Blender, ассеты и 70 навыков для ИИ. Поиск работает офлайн." width="49%"></picture></a>
+  <a href="https://github.com/FpvPrince/gamedev-nexus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-nexus-light.svg"><img src="assets/card-nexus.svg" alt="GAMEDEV NEXUS - 257 ресурсов для разработки игр, включая плагины Godot и Blender, ассеты и 70 навыков для ИИ. Поиск работает офлайн." width="49%"></picture></a>
   <a href="https://github.com/FpvPrince/flipper-apps"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-flipper-light.svg"><img src="assets/card-flipper.svg" alt="Flipper apps: игра Rune Keeper (дракон на рунах из своих карт), Card Insight (что знает твоя карта) и Jam Watch (детектор глушилки). C, NFC, Sub-GHz" width="49%"></picture></a>
 </p>
 
@@ -35,8 +35,8 @@
 #### Разработка игр
 
 <p align="center">
-  <a href="https://github.com/FpvPrince/moonfallen-sovereigns-showcase"><picture><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="games/moonfallen/live-light.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="games/moonfallen/live.webp"><source media="(prefers-color-scheme: light)" srcset="games/moonfallen/card-light.svg"><img src="games/moonfallen/card.svg" alt="MOONFALLEN · Sovereigns — мушкетёры у реки. Трейлер и галерея" width="49%"></picture></a>
-  <a href="https://github.com/FpvPrince/fpv-game-showcase"><picture><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="games/fpv/live-light.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="games/fpv/live.webp"><source media="(prefers-color-scheme: light)" srcset="games/fpv/card-light.svg"><img src="games/fpv/card.svg" alt="FPV Game — смотреть кадры игры" width="49%"></picture></a>
+  <a href="https://github.com/FpvPrince/moonfallen-sovereigns-showcase"><picture><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="games/moonfallen/live-light.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="games/moonfallen/live.webp"><source media="(prefers-color-scheme: light)" srcset="games/moonfallen/card-light.svg"><img src="games/moonfallen/card.svg" alt="MOONFALLEN · Sovereigns - мушкетёры у реки. Трейлер и галерея" width="49%"></picture></a>
+  <a href="https://github.com/FpvPrince/fpv-game-showcase"><picture><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="games/fpv/live-light.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="games/fpv/live.webp"><source media="(prefers-color-scheme: light)" srcset="games/fpv/card-light.svg"><img src="games/fpv/card.svg" alt="FPV Game - смотреть кадры игры" width="49%"></picture></a>
 </p>
 
 [▶ Смотреть MOONFALLEN · 57 с](https://fpvprince.github.io/FpvPrince/) &nbsp; · &nbsp; [Полёт из кабины в FPV Game](https://github.com/FpvPrince/fpv-game-showcase/blob/main/gameplay.gif)
@@ -45,17 +45,15 @@
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-intelligence-light.svg"><img width="100%" src="assets/axis-intelligence.svg" alt="AXIOM INTELLIGENCE"></picture></p>
 
-#### AXIOM FORGE · Как я работаю с ИИ
+#### AXIOM FORGE · Организация работы
 
-AXIOM FORGE — прототип виртуального офиса для координации работы с ИИ. Я определяю задачу, выбираю критерии проверки и принимаю результат. В FPV Game реализацию ведёт Claude. Над MOONFALLEN · Sovereigns работают Codex и Claude.
-
-Например, для трейлера я поставил задачу показать мир игры через динамику боя. После просмотра первого монтажа я вернул на доработку звук ударов. В итоговой версии отдельно слышны попадания по щиту и звон клинков. [Разбор монтажа и проверки](https://github.com/FpvPrince/FpvPrince/blob/main/engineering.md#moonfallen)
+AXIOM FORGE - прототип виртуального офиса для управления задачами. Для каждой задачи я определяю ожидаемый результат, назначаю ответственного и задаю критерии приёмки. Перед публикацией сверяю результат с исходными требованиями.
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-security-light.svg"><img width="100%" src="assets/axis-security.svg" alt="AXIOM SECURITY"></picture></p>
 
 #### Безопасность и лаборатория
 
-Объём аудита согласую с владельцем инфраструктуры. На стенде использую изолированную сеть с Windows и Linux, для испытаний радиоустройств — собственное оборудование. В публичных материалах Data Diver показаны вымышленные данные.
+Объём аудита согласую с владельцем инфраструктуры. На стенде использую изолированную сеть с Windows и Linux, для испытаний радиоустройств - собственное оборудование. В публичных материалах Data Diver показаны вымышленные данные.
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/lab-light.png"><img src="assets/lab.png" alt="Схема домашнего стенда: интернет, файрвол, изолированная домашняя сеть, лабораторный VLAN с виртуалками Kali, Windows 11 и Ubuntu, Адамант проверяет защиту; рядом радиозона: Flipper Zero, тестовая точка Wi-Fi, SDR и FPV-дрон" width="100%"></picture>
 
@@ -78,7 +76,7 @@ AXIOM FORGE — прототип виртуального офиса для ко
 | <img src="assets/ico-systems.svg" width="32" height="32" alt="Systems"> Веб | JavaScript, PWA, Cloudflare Workers, D1 | Pocket |
 | <img src="assets/ico-security.svg" width="32" height="32" alt="Security"> Безопасность | Node.js, PowerShell | Data Diver |
 | <img src="assets/ico-personal.svg" width="32" height="32" alt="FPV"> Устройства | C, NFC, Sub-GHz | Flipper Apps |
-| <img src="assets/ico-intelligence.svg" width="32" height="32" alt="Intelligence"> Автоматизация | Python, Codex, Claude | Каталог и проверка ресурсов |
+| <img src="assets/ico-intelligence.svg" width="32" height="32" alt="Intelligence"> Автоматизация | Python, GitHub Actions | Каталог и проверка ресурсов |
 | Игры | Godot, Unreal Engine | MOONFALLEN, FPV Game |
 
 <p align="center">
@@ -118,7 +116,7 @@ At **AXIOM RITE**, I build business applications and assess corporate networks. 
 | [MOONFALLEN · Sovereigns](https://github.com/FpvPrince/moonfallen-sovereigns-showcase) | City management and close combat in Godot. [Watch the trailer](https://fpvprince.github.io/FpvPrince/). |
 | [FPV Game](https://github.com/FpvPrince/fpv-game-showcase) | Cockpit and ground perspectives in Unreal Engine. |
 
-I set the goals and review the results. Claude handles implementation for FPV Game. I use Codex and Claude on MOONFALLEN. Both games remain private, with public gameplay galleries.
+AXIOM FORGE is a virtual office prototype for assigning tasks and reviewing deliverables. Both games remain private, with public gameplay galleries.
 
 I agree on scope with the owner before each assessment and use an isolated lab for testing. [Engineering notes](https://github.com/FpvPrince/FpvPrince/blob/main/engineering.md#en) · [LinkedIn](https://www.linkedin.com/in/datadiverru) · [Team website](https://datadiver-ru.github.io/en/)
 

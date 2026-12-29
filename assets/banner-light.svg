@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" width="1500" height="500" role="img" aria-label="AXIOM RITE – Order within chaos. ISHARADJA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" width="1500" height="500" role="img" aria-label="AXIOM RITE - Order within chaos. ISHARADJA">
 <style>.turn{transform-origin:150px 150px;animation:orb 65s linear infinite}.back{transform-origin:1117px 244px;animation:orb 85s linear reverse infinite}.glide{animation:pass 11s ease-in-out infinite}@keyframes pass{0%,22%{transform:translateX(-95px)}60%,100%{transform:translateX(560px)}}
 .crystal{animation:cr 4s ease-in-out infinite}@keyframes cr{0%,100%{opacity:.75}50%{opacity:1}}
 .ping{transform-box:fill-box;transform-origin:center;animation:ping 4s ease-out infinite}@keyframes ping{0%{transform:scale(1);opacity:.8}70%,100%{transform:scale(3.4);opacity:0}}
