@@ -4,9 +4,11 @@
 
 **В разработке · In development** &nbsp; / &nbsp; Codex + Claude
 
-[![MOONFALLEN · Sovereigns — скачать трейлер / Download trailer](trailer.jpg)](https://github.com/FpvPrince/FpvPrince/releases/download/moonfallen-trailer-0.42/MOONFALLEN-Sovereigns-0.42-Cinematic.mp4)
+[![MOONFALLEN · Sovereigns — смотреть трейлер / Watch trailer](trailer.jpg)](https://fpvprince.github.io/FpvPrince/)
 
-<p align="center"><a href="https://github.com/FpvPrince/FpvPrince/releases/download/moonfallen-trailer-0.42/MOONFALLEN-Sovereigns-0.42-Cinematic.mp4"><b>Скачать трейлер / Download trailer</b></a> · 1080p · 57 s · MP4 · 91 MB</p>
+<p align="center"><a href="https://fpvprince.github.io/FpvPrince/"><b>▶ Смотреть трейлер / Watch trailer</b></a> · 1080p · 57 s</p>
+
+<p align="center"><a href="https://github.com/FpvPrince/FpvPrince/releases/download/moonfallen-trailer-0.42/MOONFALLEN-Sovereigns-0.42-Cinematic.mp4">Скачать оригинал / Download original</a> · MP4 · 91 MB</p>
 
 В порту вы управляете городом. В море командуете отрядом. Когда корабли сходятся бортами, камера опускается за плечо бойца, и сражение продолжается на палубе.
 
