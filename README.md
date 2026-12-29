@@ -84,7 +84,7 @@ AXIOM FORGE - прототип виртуального офиса для упр
 #### Языки и активность · Languages and activity
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=languages-2"><img src="assets/stats.svg?v=languages-2" alt="Языки публичных проектов / Languages in public repositories" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FpvPrince/FpvPrince/refs/heads/main/assets/stats-light.svg"><img src="https://raw.githubusercontent.com/FpvPrince/FpvPrince/refs/heads/main/assets/stats.svg" alt="Языки публичных проектов / Languages in public repositories" width="100%"></picture>
 </p>
 
 <p align="center">
