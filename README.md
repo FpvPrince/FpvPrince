@@ -40,7 +40,7 @@
 
 <p>
   <a href="https://github.com/FpvPrince/FpvPrince/tree/main/games/fpv"><picture><source media="(prefers-color-scheme: light)" srcset="games/fpv/card-light.svg"><img src="games/fpv/card.svg" alt="FPV Game — смотреть кадры игры" width="49%"></picture></a>
-  <a href="https://github.com/FpvPrince/FpvPrince/tree/main/games/moonfallen"><picture><source media="(prefers-color-scheme: light)" srcset="games/moonfallen/card-light.svg"><img src="games/moonfallen/card.svg" alt="MOONFALLEN · Sovereigns — кавалерийская атака. Трейлер и галерея" width="49%"></picture></a>
+  <a href="https://github.com/FpvPrince/FpvPrince/tree/main/games/moonfallen"><picture><source media="(prefers-color-scheme: light)" srcset="games/moonfallen/card-light.svg"><img src="games/moonfallen/card.svg" alt="MOONFALLEN · Sovereigns — мушкетёры у реки. Трейлер и галерея" width="49%"></picture></a>
 </p>
 
 [Скачать трейлер MOONFALLEN · Sovereigns](https://github.com/FpvPrince/FpvPrince/releases/download/moonfallen-trailer-0.42/MOONFALLEN-Sovereigns-0.42-Cinematic.mp4) · MP4 · 1080p · 57 с
