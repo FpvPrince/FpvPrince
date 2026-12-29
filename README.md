@@ -34,6 +34,15 @@
   <a href="https://github.com/FpvPrince/pocket-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-pocket-light.svg"><img src="assets/card-pocket.svg" alt="Pocket — бюджет для двоих. Общий лимит на день с учётом счетов до зарплаты. PWA и Telegram" width="49%"></picture></a>
 </p>
 
+#### Игры в разработке
+
+<p>
+  <a href="https://github.com/FpvPrince/FpvPrince/tree/main/games/fpv"><picture><source media="(prefers-color-scheme: light)" srcset="games/fpv/card-light.svg"><img src="games/fpv/card.svg" alt="FPV Game — смотреть кадры игры" width="49%"></picture></a>
+  <a href="https://github.com/FpvPrince/FpvPrince/tree/main/games/moonfallen"><picture><source media="(prefers-color-scheme: light)" srcset="games/moonfallen/card-light.svg"><img src="games/moonfallen/card.svg" alt="MOONFALLEN · Sovereigns — смотреть кадры игры" width="49%"></picture></a>
+</p>
+
+Нажмите на карточку, чтобы посмотреть кадры игры. Обе игры в закрытой разработке.
+
 #### Открытые инструменты
 
 <p>
@@ -99,6 +108,8 @@ At AXIOM RITE, we build tools to protect data and test the security of computers
 | <img src="assets/ico-personal.svg" width="32" height="32" alt="FPV"> | **Personal.** FPV quadcopters, hardware and radio, Flipper Zero. Everything is tested in my own lab, on my own gear only. |
 
 **Products:** [Data Diver](https://github.com/FpvPrince/datadiver) – on-site office network security check with a live radar screen for the client (code is private) · [Opal](https://github.com/datadiver-ru/opal) – anonymous messenger, open source (Rust · Flutter) · [Adamant](https://github.com/datadiver-ru/adamant) – security check for Windows and your own network (Node.js · PowerShell) · [Odem](https://datadiver-ru.github.io/en/odem.html) – accounting that cannot be read from outside (Node.js) · [Pocket](https://github.com/FpvPrince/pocket-showcase) – a shared budget for two with a daily spending limit that accounts for bills due before payday (PWA · Telegram)
+
+**Games in development** · [FPV Game](https://github.com/FpvPrince/FpvPrince/tree/main/games/fpv) · [MOONFALLEN · Sovereigns](https://github.com/FpvPrince/FpvPrince/tree/main/games/moonfallen) · Screenshots only. Builds and source code are private.
 
 **Open tools:** [Flipper apps](https://github.com/FpvPrince/flipper-apps) – Rune Keeper, Card Insight and Jam Watch for Flipper Zero, in C · [Kira's toolbox](https://github.com/datadiver-ru/kira-toolbox) – small privacy tools (MIT) · [Team Check](https://t.me/teamcheck_drill_bot/drill) – a security drill for teams, in Telegram or the browser · [GameDev Nexus](https://github.com/FpvPrince/gamedev-nexus) – 254 resources for game developers, including Godot and Blender add-ons, assets and 67 agent skills, with offline search
 
