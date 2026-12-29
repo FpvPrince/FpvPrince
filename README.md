@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#ru">Русский</a> · <a href="#en">English</a> &nbsp; / &nbsp; <a href="https://github.com/FpvPrince/FpvPrince/blob/main/engineering.md">Кейсы</a> · <a href="https://fpvprince.github.io/FpvPrince/">▶ MOONFALLEN</a> · <a href="#contact">Контакты</a>
+  <a href="#ru">Русский</a> · <a href="#en">English</a> &nbsp; / &nbsp; <a href="https://github.com/FpvPrince/FpvPrince/blob/main/engineering.md">Кейсы</a> · <a href="https://fpvprince.github.io/FpvPrince/">▶ MOONFALLEN</a> · <a href="https://datadiver-ru.github.io/">AXIOM RITE</a> · <a href="#contact">Контакты</a>
 </p>
 
 <a id="ru"></a>
@@ -13,6 +13,8 @@
 В **AXIOM RITE** я разрабатываю приложения для бизнеса и оцениваю защищённость корпоративных сетей. В Data Diver заказчик видит ход проверки в реальном времени. В Pocket два человека ведут общий бюджет даже без связи.
 
 Ещё я веду два игровых проекта и собираю инструменты для разработчиков в [GameDev Nexus](https://github.com/FpvPrince/gamedev-nexus).
+
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-systems-light.svg"><img width="100%" src="assets/axis-systems.svg" alt="AXIOM SYSTEMS"></picture></p>
 
 #### Избранные проекты
 
@@ -28,22 +30,28 @@
 
 [Как устроены проекты и что можно проверить →](https://github.com/FpvPrince/FpvPrince/blob/main/engineering.md)
 
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-interactive-light.svg"><img width="100%" src="assets/axis-interactive.svg" alt="AXIOM INTERACTIVE"></picture></p>
+
 #### Разработка игр
 
 <p align="center">
-  <a href="https://github.com/FpvPrince/moonfallen-sovereigns-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="games/moonfallen/card-light.svg"><img src="games/moonfallen/card.svg" alt="MOONFALLEN · Sovereigns — мушкетёры у реки. Трейлер и галерея" width="49%"></picture></a>
-  <a href="https://github.com/FpvPrince/fpv-game-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="games/fpv/card-light.svg"><img src="games/fpv/card.svg" alt="FPV Game — смотреть кадры игры" width="49%"></picture></a>
+  <a href="https://github.com/FpvPrince/moonfallen-sovereigns-showcase"><picture><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="games/moonfallen/live-light.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="games/moonfallen/live.webp"><source media="(prefers-color-scheme: light)" srcset="games/moonfallen/card-light.svg"><img src="games/moonfallen/card.svg" alt="MOONFALLEN · Sovereigns — мушкетёры у реки. Трейлер и галерея" width="49%"></picture></a>
+  <a href="https://github.com/FpvPrince/fpv-game-showcase"><picture><source media="(prefers-reduced-motion: no-preference) and (prefers-color-scheme: light)" srcset="games/fpv/live-light.webp"><source media="(prefers-reduced-motion: no-preference)" srcset="games/fpv/live.webp"><source media="(prefers-color-scheme: light)" srcset="games/fpv/card-light.svg"><img src="games/fpv/card.svg" alt="FPV Game — смотреть кадры игры" width="49%"></picture></a>
 </p>
 
 [▶ Смотреть MOONFALLEN · 57 с](https://fpvprince.github.io/FpvPrince/) &nbsp; · &nbsp; [Полёт из кабины в FPV Game](https://github.com/FpvPrince/fpv-game-showcase/blob/main/gameplay.gif)
 
 В открытом доступе только материалы о геймплее. Исходный код и сборки обеих игр закрыты.
 
-#### Как я работаю с ИИ
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-intelligence-light.svg"><img width="100%" src="assets/axis-intelligence.svg" alt="AXIOM INTELLIGENCE"></picture></p>
 
-Я определяю задачу, выбираю критерии проверки и принимаю результат. В FPV Game реализацию ведёт Claude. В MOONFALLEN · Sovereigns над проектом работают Codex и Claude.
+#### AXIOM FORGE · Как я работаю с ИИ
+
+AXIOM FORGE — прототип виртуального офиса для координации работы с ИИ. Я определяю задачу, выбираю критерии проверки и принимаю результат. В FPV Game реализацию ведёт Claude. Над MOONFALLEN · Sovereigns работают Codex и Claude.
 
 Например, для трейлера я поставил задачу показать мир игры через динамику боя. После просмотра первого монтажа я вернул на доработку звук ударов. В итоговой версии отдельно слышны попадания по щиту и звон клинков. [Разбор монтажа и проверки](https://github.com/FpvPrince/FpvPrince/blob/main/engineering.md#moonfallen)
+
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-security-light.svg"><img width="100%" src="assets/axis-security.svg" alt="AXIOM SECURITY"></picture></p>
 
 #### Безопасность и лаборатория
 
@@ -73,12 +81,12 @@
 | <img src="assets/ico-intelligence.svg" width="32" height="32" alt="Intelligence"> Автоматизация | Python, Codex, Claude | Каталог и проверка ресурсов |
 | Игры | Godot, Unreal Engine | MOONFALLEN, FPV Game |
 
-<details>
-<summary>Языки открытых проектов и активность на GitHub</summary>
-
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats.svg" alt="Языки открытых проектов, обновляется каждый день" width="70%"></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats.svg" alt="Открытые проекты, языки, активность за месяц и релизы" width="100%"></picture>
 </p>
+
+<details>
+<summary>График активности на GitHub</summary>
 <p align="center">
   <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FpvPrince/FpvPrince/output/snake-light.svg"><img src="https://raw.githubusercontent.com/FpvPrince/FpvPrince/output/snake.svg" alt="Змейка проползает по графику активности и съедает дни с коммитами" width="100%"></picture>
 </p>

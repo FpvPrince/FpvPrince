@@ -44,7 +44,16 @@ const COLORS = {
   if (rest) top.push(['Другие', rest]);
   const days = repos.map((r) => new Date(r.pushed_at)).sort((a, b) => b - a);
   const last = days[0] ? days[0].toISOString().slice(0, 10).split('-').reverse().join('.') : '–';
-  const stat = { repos: repos.length, langs: Object.keys(langs).length, last };
+  const recent = days.filter(d => Date.now() - d.getTime() < 30 * 86400000).length;
+  // Count only public projects with a published release, excluding drafts.
+  const releases = [];
+  for (const repo of repos.filter(r => r.visibility === 'public')) {
+    const list = await get(repo.url + '/releases?per_page=5');
+    for (const release of list.filter(x => !x.draft && x.published_at))
+      releases.push({ name: repo.name, tag: release.tag_name, date: release.published_at });
+  }
+  releases.sort((a,b) => b.date.localeCompare(a.date));
+  const stat = { recent, releases, repos: repos.length, langs: Object.keys(langs).length, last };
   for (const light of [false, true]) fs.writeFileSync(path.join(__dirname, '..', '..', 'assets', light ? 'stats-light.svg' : 'stats.svg'), render(top, total, stat, light));
   console.log(`repos=${stat.repos} langs=${stat.langs} last=${last}`);
 })().catch((e) => { console.error(e.message); process.exit(1); });
@@ -60,7 +69,7 @@ function render(top, total, stat, light) {
   const T = light
     ? { bg1: '#ECEBE6', bg2: '#ECEBE6', line: '#cfccc4', ink: '#0A0A0C', mut: '#5c5b66', acc: '#7a63a8', track: '#dcdad3' }
     : { bg1: '#0A0A0C', bg2: '#0A0A0C', line: '#24242C', ink: '#ECEBE6', mut: '#9a99a3', acc: '#A18ACB', track: '#24242C' };
-  const W = 600, Hh = 230, x0 = 36, bw = W - 72;
+  const W = 600, Hh = 364, x0 = 36, bw = W - 72;
   let x = x0;
   const segs = top.map(([k, v], i) => {
     const w = Math.max(2, (v / total) * bw);
@@ -85,10 +94,16 @@ text{font:500 13px Manrope,'Segoe UI',system-ui,-apple-system,Arial,sans-serif}
 <defs><radialGradient id="bg" cx=".85" cy=".2" r="1"><stop offset="0" stop-color="${T.bg1}"/><stop offset="1" stop-color="${T.bg2}"/></radialGradient>
 <clipPath id="bar"><rect x="${x0}" y="96" width="${bw}" height="12" rx="6"/></clipPath></defs>
 <rect x=".5" y=".5" width="${W - 1}" height="${Hh - 1}" rx="20" fill="url(#bg)" stroke="${T.line}"/>
-<text class="k" x="${x0}" y="46" fill="${T.acc}">LANGUAGES · ЯЗЫКИ ОТКРЫТЫХ ПРОЕКТОВ</text>
-<text x="${x0}" y="74" fill="${T.mut}">${stat.repos} репозиториев · ${stat.langs} языков · обновлено ${esc(stat.last)}</text>
+<text class="k" x="${x0}" y="46" fill="${T.acc}">AXIOM RITE · ОТКРЫТЫЕ ПРОЕКТЫ</text>
+<text x="${x0}" y="74" fill="${T.mut}">${stat.repos} репозиториев · ${stat.langs} языков · последний push ${esc(stat.last)}</text>
 <rect x="${x0}" y="96" width="${bw}" height="12" rx="6" fill="${T.track}"/>
 <g clip-path="url(#bar)">${segs}</g>
 ${legend}
+<path d="M36 218H564" stroke="${T.line}"/>
+<text class="k" x="36" y="247" fill="${T.acc}">ЗА 30 ДНЕЙ</text>
+<text x="36" y="291" fill="${T.ink}" style="font-size:34px">${stat.recent}</text>
+<text x="36" y="321" fill="${T.mut}">активных проектов</text>
+<text class="k" x="214" y="247" fill="${T.acc}">ПОСЛЕДНИЕ РЕЛИЗЫ</text>
+${stat.releases.slice(0,3).map(({name,tag,date},i) => `<text x="214" y="${275+i*25}" fill="${T.ink}">${esc((name+' · '+tag).slice(0,32))}</text><text x="564" y="${275+i*25}" text-anchor="end" fill="${T.mut}">${date.slice(0,10)}</text>`).join('') || `<text x="214" y="275" fill="${T.mut}">Нет публичных релизов</text>`}
 </svg>`;
 }
