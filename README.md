@@ -10,9 +10,9 @@
 
 ### ISHARADJA · Разработка ПО и информационная безопасность
 
-В **AXIOM RITE** я разрабатываю приложения для бизнеса и оцениваю защищённость корпоративных сетей. В Data Diver заказчик видит ход проверки в реальном времени. В Pocket два человека ведут общий бюджет даже без связи.
+Разрабатываю бизнес-приложения, проверяю безопасность корпоративных сетей и создаю игры на Godot и Unreal Engine. В **Data Diver** заказчик видит ход аудита. В **Pocket** два человека ведут общий бюджет даже без сети.
 
-Ещё я веду два игровых проекта и собираю инструменты для разработчиков в [GameDev Nexus](https://github.com/FpvPrince/gamedev-nexus).
+[Проекты](https://datadiver-ru.github.io/#work) · [Инженерные решения](https://github.com/FpvPrince/FpvPrince/blob/main/engineering.md) · [Игровые видео](https://datadiver-ru.github.io/#games) · [Визуальные эксперименты](#studies)
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-systems-light.svg"><img width="100%" src="assets/axis-systems.svg" alt="AXIOM SYSTEMS"></picture></p>
 
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/FpvPrince/gamedev-nexus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-nexus-light.svg"><img src="assets/card-nexus.svg" alt="GAMEDEV NEXUS - 257 ресурсов для разработки игр, включая плагины Godot и Blender, ассеты и 70 навыков для ИИ. Поиск работает офлайн." width="49%"></picture></a>
+  <a href="https://github.com/FpvPrince/gamedev-nexus"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-nexus-light.svg"><img src="assets/card-nexus.svg" alt="GAMEDEV NEXUS - 257 ресурсов для разработки игр, включая плагины Godot и Blender, ассеты и инструменты. Поиск работает офлайн." width="49%"></picture></a>
   <a href="https://github.com/FpvPrince/flipper-apps"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-flipper-light.svg"><img src="assets/card-flipper.svg" alt="Flipper apps: игра Rune Keeper (дракон на рунах из своих карт), Card Insight (что знает твоя карта) и Jam Watch (детектор глушилки). C, NFC, Sub-GHz" width="49%"></picture></a>
 </p>
 
@@ -57,17 +57,19 @@ AXIOM FORGE - прототип виртуального офиса для упр
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/lab-light.png"><img src="assets/lab.png" alt="Схема домашнего стенда: интернет, файрвол, изолированная домашняя сеть, лабораторный VLAN с виртуалками Kali, Windows 11 и Ubuntu, Адамант проверяет защиту; рядом радиозона: Flipper Zero, тестовая точка Wi-Fi, SDR и FPV-дрон" width="100%"></picture>
 
-<details>
-<summary>Другие проекты AXIOM RITE и Data Diver</summary>
-
-[Опал](https://github.com/datadiver-ru/opal) · [Адамант](https://github.com/datadiver-ru/adamant) · [Одем](https://datadiver-ru.github.io/odem.html)
+<p align="center">
+<a href="https://github.com/datadiver-ru/adamant"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-adamant-light.svg"><img width="49%" src="assets/card-adamant.svg" alt="Adamant"></picture></a>
+<a href="https://github.com/datadiver-ru/opal"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-opal-light.svg"><img width="49%" src="assets/card-opal.svg" alt="Opal"></picture></a>
+</p>
 
 <p align="center">
   <a href="https://github.com/datadiver-ru/kira-toolbox"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-toolbox-light.svg"><img src="assets/card-toolbox.svg" alt="Kira's toolbox: инструменты приватности, чистка фото, проверка пароля по утечкам, аудит автозапуска. Python, PowerShell, MIT" width="49%"></picture></a>
   <a href="https://t.me/teamcheck_drill_bot/drill"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-teamcheck-light.svg"><img src="assets/card-teamcheck.svg" alt="Team Check: тренировка по безопасности для команды, 15 ситуаций и слабое место команды. Telegram и браузер" width="49%"></picture></a>
 </p>
 
-</details>
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-engineering-light.svg"><img width="100%" src="assets/axis-engineering.svg" alt="ENGINEERING"></picture></p>
+
+[Одем](https://datadiver-ru.github.io/odem.html) · [Интерактивное демо](https://datadiver-ru.github.io/demo.html) · [Архитектура и проверка решений](https://github.com/FpvPrince/FpvPrince/blob/main/engineering.md)
 
 #### Технологии
 
@@ -77,25 +79,36 @@ AXIOM FORGE - прототип виртуального офиса для упр
 | <img src="assets/ico-security.svg" width="32" height="32" alt="Security"> Безопасность | Node.js, PowerShell | Data Diver |
 | <img src="assets/ico-personal.svg" width="32" height="32" alt="FPV"> Устройства | C, NFC, Sub-GHz | Flipper Apps |
 | <img src="assets/ico-intelligence.svg" width="32" height="32" alt="Intelligence"> Автоматизация | Python, GitHub Actions | Каталог и проверка ресурсов |
-| Игры | Godot, Unreal Engine | MOONFALLEN, FPV Game |
+| <img src="assets/ico-games.svg" width="32" height="32" alt="Games"> Игры | Godot, Unreal Engine | MOONFALLEN, FPV Game |
+
+<a id="studies"></a>
+
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-studies-light.svg"><img width="100%" src="assets/axis-studies.svg" alt="VISUAL STUDIES"></picture></p>
+
+Терминальная графика и интерактивные эксперименты для рабочего стола.
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats.svg" alt="Открытые проекты, языки, активность за месяц и релизы" width="100%"></picture>
+<a href="https://github.com/FpvPrince/ascii-black-hole"><img width="49%" src="assets/study-ascii-black-hole.svg" alt="ASCII Black Hole"></a>
+<a href="https://github.com/FpvPrince/ascii-rose"><img width="49%" src="assets/study-ascii-rose.svg" alt="ASCII Rose"></a>
 </p>
 
-<details>
-<summary>График активности на GitHub</summary>
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FpvPrince/FpvPrince/output/snake-light.svg"><img src="https://raw.githubusercontent.com/FpvPrince/FpvPrince/output/snake.svg" alt="Змейка проползает по графику активности и съедает дни с коммитами" width="100%"></picture>
+<a href="https://github.com/FpvPrince/cathedral"><img width="49%" src="assets/study-cathedral.svg" alt="Cathedral"></a>
+<a href="https://github.com/FpvPrince/dark-forest"><img width="49%" src="assets/study-dark-forest.svg" alt="Dark Forest"></a>
 </p>
 
-</details>
+<p align="center">
+<a href="https://github.com/FpvPrince/creepy-eyes"><img width="49%" src="assets/study-creepy-eyes.svg" alt="Creepy Eyes"></a>
+<a href="https://github.com/FpvPrince/familiar"><img width="49%" src="assets/study-familiar.svg" alt="Familiar"></a>
+</p>
 
 <a id="contact"></a>
 
+<p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-contact-light.svg"><img width="100%" src="assets/axis-contact.svg" alt="CONTACT"></picture></p>
+
 #### Сотрудничество
 
-Обсудить разработку внутреннего сервиса, автоматизацию процессов или аудит инфраструктуры можно через [LinkedIn](https://www.linkedin.com/in/datadiverru) или [Telegram](https://t.me/datadiver_ru).
+Обсудить разработку внутреннего сервиса, автоматизацию процессов или аудит инфраструктуры можно по почте [isharadja69@gmail.com](mailto:isharadja69@gmail.com), через [LinkedIn](https://www.linkedin.com/in/datadiverru) или [Telegram](https://t.me/datadiver_ru).
 
 [Сайт команды](https://datadiver-ru.github.io) · [Data Diver на GitHub](https://github.com/datadiver-ru)
 
@@ -111,10 +124,12 @@ At **AXIOM RITE**, I build business applications and assess corporate networks. 
 | --- | --- |
 | [Data Diver](https://github.com/FpvPrince/datadiver) | A live view of an office security assessment and a prioritized report using fictional data. |
 | [Pocket](https://github.com/FpvPrince/pocket-showcase) | Two phones share a daily budget. Expenses recorded offline sync when connectivity returns. |
-| [GameDev Nexus](https://github.com/FpvPrince/gamedev-nexus) | An offline catalog of 257 resources for Godot, Blender and AI workflows. |
+| [GameDev Nexus](https://github.com/FpvPrince/gamedev-nexus) | An offline catalog of 257 resources for Godot, Blender and production workflows. |
 | [Flipper Apps](https://github.com/FpvPrince/flipper-apps) | Three C applications for NFC, low-frequency RFID and Sub-GHz radio. |
 | [MOONFALLEN · Sovereigns](https://github.com/FpvPrince/moonfallen-sovereigns-showcase) | City management and close combat in Godot. [Watch the trailer](https://fpvprince.github.io/FpvPrince/). |
 | [FPV Game](https://github.com/FpvPrince/fpv-game-showcase) | Cockpit and ground perspectives in Unreal Engine. |
+
+[Adamant](https://github.com/datadiver-ru/adamant) · [Opal](https://github.com/datadiver-ru/opal) · [Odem](https://datadiver-ru.github.io/en/odem.html) · [Kira’s Toolbox](https://github.com/datadiver-ru/kira-toolbox) · [Visual studies](#studies)
 
 AXIOM FORGE is a virtual office prototype for assigning tasks and reviewing deliverables. Both games remain private, with public gameplay galleries.
 
@@ -124,5 +139,5 @@ I agree on scope with the owner before each assessment and use an isolated lab f
 <p align="center">
   <a href="https://t.me/datadiver_ru"><img src="assets/btn-telegram.svg" alt="Telegram" height="40"></a>
   <a href="https://www.linkedin.com/in/datadiverru"><img src="assets/btn-linkedin.svg" alt="LinkedIn" height="40"></a>
-  <a href="https://datadiver-ru.github.io"><img src="assets/btn-site.svg" alt="Data Diver" height="40"></a>
+  <a href="https://datadiver-ru.github.io"><img src="assets/btn-site.svg" alt="AXIOM RITE" height="40"></a>
 </p>

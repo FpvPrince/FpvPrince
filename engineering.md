@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/cases.svg" width="100%" alt="AXIOM RITE / Engineering"></p>
+
 [← ISHARADJA · AXIOM RITE](https://github.com/FpvPrince) &nbsp; / &nbsp; [English](#en)
 
 # Инженерные решения
