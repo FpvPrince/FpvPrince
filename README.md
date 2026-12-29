@@ -12,7 +12,7 @@
 
 Разрабатываю бизнес-приложения, проверяю безопасность корпоративных сетей и создаю игры на Godot и Unreal Engine. В **Data Diver** заказчик видит ход аудита. В **Pocket** два человека ведут общий бюджет даже без сети.
 
-[Проекты](https://datadiver-ru.github.io/#work) · [Инженерные решения](https://github.com/FpvPrince/FpvPrince/blob/main/engineering.md) · [Игровые видео](https://datadiver-ru.github.io/#games) · [Визуальные эксперименты](#studies)
+[Проекты](https://datadiver-ru.github.io/#work) · [Инженерные решения](https://github.com/FpvPrince/FpvPrince/blob/main/engineering.md) · [Игровые видео](https://datadiver-ru.github.io/#games) · [Визуальные эксперименты](https://datadiver-ru.github.io/#studies)
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-systems-light.svg"><img width="100%" src="assets/axis-systems.svg" alt="AXIOM SYSTEMS"></picture></p>
 
@@ -81,6 +81,16 @@ AXIOM FORGE - прототип виртуального офиса для упр
 | <img src="assets/ico-intelligence.svg" width="32" height="32" alt="Intelligence"> Автоматизация | Python, GitHub Actions | Каталог и проверка ресурсов |
 | <img src="assets/ico-games.svg" width="32" height="32" alt="Games"> Игры | Godot, Unreal Engine | MOONFALLEN, FPV Game |
 
+#### Языки и активность · Languages and activity
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg"><img src="assets/stats.svg" alt="Языки публичных проектов, активность и последние релизы / Languages, activity and releases" width="100%"></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/FpvPrince/FpvPrince/output/snake-light.svg"><img src="https://raw.githubusercontent.com/FpvPrince/FpvPrince/output/snake.svg" alt="Змейка на графике активности GitHub / Contribution snake" width="100%"></picture>
+</p>
+
 <a id="studies"></a>
 
 <p><picture><source media="(prefers-color-scheme: light)" srcset="assets/axis-studies-light.svg"><img width="100%" src="assets/axis-studies.svg" alt="VISUAL STUDIES"></picture></p>
@@ -129,7 +139,7 @@ At **AXIOM RITE**, I build business applications and assess corporate networks. 
 | [MOONFALLEN · Sovereigns](https://github.com/FpvPrince/moonfallen-sovereigns-showcase) | City management and close combat in Godot. [Watch the trailer](https://fpvprince.github.io/FpvPrince/). |
 | [FPV Game](https://github.com/FpvPrince/fpv-game-showcase) | Cockpit and ground perspectives in Unreal Engine. |
 
-[Adamant](https://github.com/datadiver-ru/adamant) · [Opal](https://github.com/datadiver-ru/opal) · [Odem](https://datadiver-ru.github.io/en/odem.html) · [Kira’s Toolbox](https://github.com/datadiver-ru/kira-toolbox) · [Visual studies](#studies)
+[Adamant](https://github.com/datadiver-ru/adamant) · [Opal](https://github.com/datadiver-ru/opal) · [Odem](https://datadiver-ru.github.io/en/odem.html) · [Kira’s Toolbox](https://github.com/datadiver-ru/kira-toolbox) · [Visual studies](https://datadiver-ru.github.io/en/#studies)
 
 AXIOM FORGE is a virtual office prototype for assigning tasks and reviewing deliverables. Both games remain private, with public gameplay galleries.
 
