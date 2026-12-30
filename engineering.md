@@ -24,6 +24,8 @@
 
 **Решение.** Приложение резервирует обязательные платежи и делит остаток на число дней. Все суммы хранит в целых копейках. PWA принимает записи без подключения, а после восстановления связи объединяет их с записями партнёра. Облачная часть использует Cloudflare Workers и D1. Telegram служит вторым способом ввода расходов.
 
+**Прозрачность расчёта.** В окне «Как посчитано?» можно проверить дневной лимит по шагам. Пейзаж меняется в течение суток, а блики на карточках следуют за солнцем и луной. [Интерфейс и пример расчёта](https://datadiver-ru.github.io/pocket.html).
+
 **Пример расчёта.** Из 18 000 ₽ вычитаем 6 000 ₽ на счета. На десять дней остаётся 12 000 ₽, то есть **1 200 ₽ в день на двоих**. [Посмотреть план, календарь и дневной лимит](https://github.com/FpvPrince/pocket-showcase#screens).
 
 <a id="nexus"></a>
@@ -77,7 +79,7 @@
 | Project | Design decision and evidence |
 | --- | --- |
 | [Data Diver](https://github.com/FpvPrince/datadiver) | I linked the agreed assessment scope to a live customer view and a report with three priorities. Public examples use fictional data. |
-| [Pocket](https://github.com/FpvPrince/pocket-showcase) | The app reserves upcoming bills before calculating the daily allowance. It stores whole kopecks and syncs offline entries from two phones. |
+| [Pocket](https://github.com/FpvPrince/pocket-showcase) | The app shows how upcoming bills affect the daily limit step by step. [Explore the interface](https://datadiver-ru.github.io/en/pocket.html). It stores whole kopecks and syncs offline entries from two phones. |
 | [GameDev Nexus](https://github.com/FpvPrince/gamedev-nexus) | I organized 257 resources in an offline catalog with filters for license, version and test status. Users can preview installation plans. |
 | [Flipper Apps](https://github.com/FpvPrince/flipper-apps) | Three separate C applications cover gameplay, card information and radio interference monitoring. Source and screenshots are public. |
 | [MOONFALLEN](https://fpvprince.github.io/FpvPrince/) | I directed the trailer brief and reviewed the combat audio. Compare the town before and after the raid. Music and some impacts were added in postproduction. |

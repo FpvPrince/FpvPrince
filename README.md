@@ -10,7 +10,7 @@
 
 ### ISHARADJA · Разработка ПО и информационная безопасность
 
-Разрабатываю бизнес-приложения, проверяю безопасность корпоративных сетей и создаю игры на Godot и Unreal Engine. В **Data Diver** заказчик видит ход аудита. В **Pocket** два человека ведут общий бюджет даже без сети.
+Разрабатываю бизнес-приложения, проверяю безопасность корпоративных сетей и создаю игры на Godot и Unreal Engine. В **Data Diver** заказчик видит ход аудита. В [Pocket](https://datadiver-ru.github.io/pocket.html) двое ведут общий бюджет, сверяют расчёт дневного лимита и отмечают покупки даже без сети.
 
 [Проекты](https://datadiver-ru.github.io/#work) · [Инженерные решения](https://github.com/FpvPrince/FpvPrince/blob/main/engineering.md) · [Игровые видео](https://datadiver-ru.github.io/#games) · [Визуальные эксперименты](https://datadiver-ru.github.io/#studies)
 
@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://github.com/FpvPrince/datadiver"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-datadiver-light.svg"><img src="assets/card-datadiver.svg" alt="Data Diver: проверка защиты офисной сети на месте, с живым экраном-радаром для заказчика. Node.js, PowerShell" width="49%"></picture></a>
-  <a href="https://github.com/FpvPrince/pocket-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-pocket-light.svg"><img src="assets/card-pocket.svg" alt="Pocket - бюджет для двоих. Общий лимит на день с учётом счетов до зарплаты. PWA и Telegram" width="49%"></picture></a>
+  <a href="https://github.com/FpvPrince/pocket-showcase"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-pocket-light.svg"><img src="assets/card-pocket.svg" alt="Pocket - бюджет для двоих. Расчёт дневного лимита по шагам, общие покупки и Telegram" width="49%"></picture></a>
 </p>
 
 <p align="center">
@@ -133,7 +133,7 @@ At **AXIOM RITE**, I build business applications and assess corporate networks. 
 | Selected work | What you can explore |
 | --- | --- |
 | [Data Diver](https://github.com/FpvPrince/datadiver) | A live view of an office security assessment and a prioritized report using fictional data. |
-| [Pocket](https://github.com/FpvPrince/pocket-showcase) | Two phones share a daily budget. Expenses recorded offline sync when connectivity returns. |
+| [Pocket](https://github.com/FpvPrince/pocket-showcase) | A shared budget with step-by-step calculations, offline sync and Telegram expense tracking. [View the new interface](https://datadiver-ru.github.io/en/pocket.html). |
 | [GameDev Nexus](https://github.com/FpvPrince/gamedev-nexus) | An offline catalog of 257 resources for Godot, Blender and production workflows. |
 | [Flipper Apps](https://github.com/FpvPrince/flipper-apps) | Three C applications for NFC, low-frequency RFID and Sub-GHz radio. |
 | [MOONFALLEN · Sovereigns](https://github.com/FpvPrince/moonfallen-sovereigns-showcase) | City management and close combat in Godot. [Watch the trailer](https://fpvprince.github.io/FpvPrince/). |
